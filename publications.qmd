@@ -6,6 +6,10 @@ title: Publications
 
 **Horta-Lacueva, Q.J.B.**, Snorrason, S.S., Rayssac, C.M., Sciannaméa, M.P., Lesdalon, Rebecca L, K., Jónsson, Z.O., et al. (2026) Asymmetric reproductive isolation in sympatric Arctic charr morphs revealed by a comprehensive examination of reproductive barriers. *Evolutionary Journal of the Linnean Society, 5.* doi.org/10.1093/evolinnean/kzag005
 
+::: {.float-end style="width: 225px; margin-left: 1rem; margin-bottom: 0.5rem;"}
+![](images/clipboard-3700060965.jpeg){width="225"}
+:::
+
 **Horta-lacueva,** **Q.J.B.**, Müller, J., Uller, T., Flecks, M., Gabelaia, M., Hipsley, C.A., Kirchner, M., Müller, J., Feiner, N. (2026) Neural crest cell biology shapes lizard skull evolution across evolutionary time scales. *Evolution Letters*, 1–13. doi.org/10.1093/evlett/qraf050
 
 Tsubio, M.,  Sztepanacz, S., De Lisle, S., Voje, K.L., Grabowki, M., Hopkins, M., Porto, A., Balk, M., Pontarp, A., Rossoni, D., Hildesheim, L., **Horta-Lacueva, Q.J.B**., Hohmann, N., Holstad, A., Lürig, M., Milocco, L., Nilén, S., Passorotto, A., Svensson, E., Villegas, C., Winslott, E., Liow, L., Hunt, G., Love, A., Houle, D. (2024) The paradox of predictability provides a bridge between micro- and macroevolution. *JEB*. doi.org/10.1093/jeb/voae103
